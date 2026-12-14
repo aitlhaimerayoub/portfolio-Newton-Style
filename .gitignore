@@ -1,0 +1,9 @@
+node_modules
+dist
+*.tsbuildinfo
+.env.local
+
+# Kept on this computer only
+.claude
+CLAUDE.md
+ayoubtimer.github.io-main/

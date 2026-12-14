@@ -23,6 +23,7 @@ export const en = {
       { term: 'Availability', detail: 'Available for freelance work' },
     ],
     cv: 'Download CV',
+    cvAsk: 'Which language would you like?',
     photo: 'Ayoub Ait Lhaimer, smiling, in a dark jacket and shirt',
     spoken: 'Languages I speak',
     languages: ['Arabic, native', 'French, fluent', 'English, fluent', 'Russian, fluent'],

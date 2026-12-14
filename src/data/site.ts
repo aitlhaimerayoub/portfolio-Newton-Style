@@ -7,12 +7,18 @@ export const person = {
   name: 'Ayoub Ait Lhaimer',
   email: 'ayoubaitlhaimer500@gmail.com',
   whatsapp: 'https://wa.me/212621192855',
-  cv: 'Ayoub-Ait-Lhaimer-CV.pdf',
   // Any profile set to null disappears from the header and the contact section.
   github: 'https://github.com/aitlhaimerayoub' as string | null,
   linkedin: 'https://www.linkedin.com/in/ayoub-ait-lhaimer-553603325/' as string | null,
   instagram: 'https://www.instagram.com/ayoublhaimer/' as string | null,
 }
+
+/** The CV in each language, in public/. Their text is in cv/. */
+export const cvs = [
+  { lang: 'fr', name: 'Français', file: 'Ayoub-Ait-Lhaimer-CV-FR.pdf' },
+  { lang: 'en', name: 'English', file: 'Ayoub-Ait-Lhaimer-CV-EN.pdf' },
+  { lang: 'ar', name: 'العربية', file: 'Ayoub-Ait-Lhaimer-CV-AR.pdf' },
+]
 
 /** Page order. Labels come from src/i18n. */
 export const sections = ['about', 'experience', 'expertise', 'work', 'studies', 'skills', 'contact'] as const

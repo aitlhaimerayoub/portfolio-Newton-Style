@@ -24,6 +24,7 @@ export const fr: Text = {
       { term: 'Disponibilité', detail: 'Disponible pour des missions freelance' },
     ],
     cv: 'Télécharger le CV',
+    cvAsk: 'Dans quelle langue ?',
     photo: 'Ayoub Ait Lhaimer, souriant, en veste et chemise sombres',
     spoken: 'Langues parlées',
     languages: ['Arabe, langue maternelle', 'Français, courant', 'Anglais, courant', 'Russe, courant'],

@@ -1,12 +1,11 @@
-import { Download } from 'lucide-react'
 import { motion } from 'motion/react'
 import { Art } from '../components/Art'
+import { CvPicker } from '../components/CvPicker'
 import { Gift } from '../components/Gift'
 import { Fade, Lines, ScrubText } from '../components/Reveal'
 import { SpaceWords } from '../components/SpaceWords'
 import { Timeline } from '../components/Timeline'
 import { Zoom } from '../components/Zoom'
-import { person } from '../data/site'
 import { useText } from '../lib/i18n'
 
 export function About() {
@@ -41,9 +40,7 @@ export function About() {
                     </div>
                   ))}
                 </dl>
-                <a href={`${import.meta.env.BASE_URL}${person.cv}`} download className="btn btn-ink mt-8 lg:mt-6">
-                  {t.cv} <Download size={18} aria-hidden="true" />
-                </a>
+                <CvPicker className="mt-8 lg:mt-6" />
               </Fade>
             </div>
           </div>

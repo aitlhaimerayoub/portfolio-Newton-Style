@@ -286,3 +286,6 @@ html[data-theme='dark'] {
 @media (prefers-reduced-motion: reduce) {
   .gift-joy, .gift-words, .gift-sparks i::after { animation: none; }
 }
+
+/* The falling apple stays out of the way while the CV menu is open. */
+body:has(.cv-open) .apple { opacity: 0 !important; }

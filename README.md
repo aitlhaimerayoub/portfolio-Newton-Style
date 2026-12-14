@@ -22,7 +22,8 @@ Links, tools, dates and artworks are in `src/data/site.ts`. `?lang=fr` in the ad
 - A project's `live` and `github`: set an address and the buttons appear on the project.
 - Logo: `src/components/Logo.tsx`; its colours for each mode are under `.logo` in `src/index.css`.
 - Dark mode colours: the `data-theme='dark'` block in `src/index.css`. Dark is the default.
-- CV: replace `public/Ayoub-Ait-Lhaimer-CV.pdf`.
+- CV: edit `cv/cv-fr.html`, `cv-en.html` or `cv-ar.html`, open it in Chrome, print it to PDF (A4) and save it over
+  `public/Ayoub-Ait-Lhaimer-CV-FR.pdf`, `-EN.pdf` or `-AR.pdf`.
 - Site address for search engines and share cards: `.env`.
 
 Colours and type sizes are at the top of `src/index.css`.
